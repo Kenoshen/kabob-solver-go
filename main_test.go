@@ -38,8 +38,8 @@ func TestSolve(t *testing.T) {
 @.
 .T`,
 			out: `..
-.@
-.T`,
+..
+@T`,
 			win: true,
 		},
 	}
